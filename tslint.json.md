@@ -115,8 +115,8 @@ Create the following `tslint.json` in the project root folder:
       "check-type"
     ],
 
-    "directive-selector": [true, "attribute", "app", "camelCase"],
-    "component-selector": [true, "element", "app", "kebab-case"],
+    "directive-selector": [true, "attribute", "br", "camelCase"],
+    "component-selector": [true, "element", "br", "kebab-case"],
     "use-input-property-decorator": true,
     "use-output-property-decorator": true,
     "use-host-property-decorator": true,
